@@ -1,82 +1,50 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <title>Home</title>
   <meta charset="utf-8">
-  <meta name="description" content="Nicholas' Personal Site">
+  <title>Nick Long</title>
+  <meta name="description" content="Nick Long is a maker who takes photos, crafts, and builds things for the web.">
   <meta name="author" content="Nicholas Long">
-  <meta name="viewport" content="width=device-width">
-  <link rel="stylesheet" href="req/styles.css" type="text/css">
-  <link href="https://fonts.googleapis.com/css?family=Raleway" rel="stylesheet">
-  <link rel="icon" type="image/ico" href="req/logo.png">
-  <script src="https://kit.fontawesome.com/848d8a97d4.js" crossorigin="anonymous"></script>
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
-  <script src="req/script.js" type="text/javascript"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="req/styles.css">
+  <link rel="icon" type="image/png" href="req/logo.png">
 </head>
 <body>
-  <nav class="nav" id="nav">
-    <div class="name">
-      <img class="name_img" src="req/name.png" alt="Logo that says Nicholas Long"></img>
+  <header class="nav">
+    <a class="name" href="index.html"><img class="name_img" src="req/name.png" width="1800" height="600" alt="Nicholas Long, home"></a>
+    <nav class="links" aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="rocking-chair.html">Rocking chair</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+  <main class="content">
+    <img id="portrait" src="req/portrait.jpeg" width="900" height="1200" alt="Nick Long smiling on a forest path, with a deer standing behind">
+    <div id="welcome">
+      <h1>Hi, I'm Nick Long.</h1>
+      <p class="lead">I'm a maker. I take photos, craft, and build things for the web.</p>
+      <p>
+        I've been teaching myself photography since I was 12, and I'm now
+        curating the best of a very large collection.
+      </p>
+      <p>
+        A few years ago I bought a Cricut machine on a whim, and it turned into
+        a real love of crafting. I enjoy picking up a new tool and working out
+        what I can make with it. My biggest project so far is a
+        <a href="rocking-chair.html">rocking chair</a>.
+      </p>
+      <p>
+        I built this site to sharpen my web development skills and to have a
+        place to share what I make.
+      </p>
+      <p><a class="button" href="contact.html">Get in touch</a></p>
     </div>
-    <div class="links" id="links">
-      <a onclick="navBar()" class="links h_nav icon" aria-label="Navigation Button">
-        <i aria-hidden="true" class="fas fa-bars fa-2x" title=></i>
-      </a>
-      <a href="index.html" class="h_nav">Home</a>
-      <a href="photography.html" class="h_nav">Photography</a>
-      <a href="technology.html" class="h_nav">Crafting</a>
-      <a href="cooking.html" class="h_nav">Cooking</a>
-      <a href="contact.html" class="h_nav">Contact</a>
-    </div>
-
-  </nav>
-  <!-- CONTENT -->
-  <div class='content'>
-    <!--PROFILE SECTION-->
-    <div class="inner_content">
-      <div id="welcome">
-        <span id="portrait_span"><img id="portrait" src="req/portrait.jpeg"></img></span>
-        <span>
-        <p><b>Hello! </b>My name is Nicholas but most people just call
-          me Nick. I developed this site to try and refine my
-          web development skills and share some of the things I love.
-        </p>
-        <p>
-          I have been teaching myself photography since I was 12 so my library is huge,
-          yet I haven't really curated that collection. I have started the work of paring down the thousands
-          of photos I have taken and curating the best selection over the years. I hope to start to work of transferring
-          those photos to this site in 2025.
-        </p>
-          
-          <p>
-          A new hobby I picked up in the last few years involved buying a Cricut machine on a whim. This has transformed into a new love for crafts
-            and crafting. I have made various things over the last few years that have, honestly, impressed myself! Many thanks deserved to the
-            many creators online who share such great SVGs and project ideas as that inspiration and ease has made becoming a crafter so much
-            easier.
-        </p>
-          <p>
-          In university, I had an awakening on the food industry and the horrors I had been contributing to with my diet. I have been 
-          eating plant based for over 5 years now. In that journey I have discovered many of the things I was eating before were contributing
-            to my poor gut health. Eating a healthy balanced diet with treats always allowed (in moderation of course) is important to me and I 
-            would like to share some of the favourite things I like to eat here with you. I also like to encourage others to adopt a more plant
-            based diet for various reasons including animal welfare, environmental harm, and general health.
-        </p>
-        <p>
-          It's clear that my true love is to be creative and I hope I can share
-          that with you; whether that be through my crafts, recipes, or
-          photography.
-        </p>
-        <p>
-          Best Regards,
-        </p>
-        <img src="req/logo.png" width="50px">
-      </div>
-    </span>
-    </div>
-    <!--PROFILE SECTION END-->
-    <div class="footer">
-      <p> Nicholas Long &copy; 2025 </p>
-    </div>
-  </div>
+  </main>
+  <footer class="footer">
+    <p>&copy; Nicholas Long</p>
+  </footer>
 </body>
 </html>
