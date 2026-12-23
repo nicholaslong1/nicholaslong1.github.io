@@ -177,6 +177,59 @@ h1 {
 	width: 100%;
 }
 
+/*PROJECT PAGES*/
+.article {
+	display: block;
+}
+
+.article h2 {
+	line-height: 1.2;
+	margin: 1.5em 0 0.5em;
+}
+
+.article p {
+	max-width: 42em;
+}
+
+.article img {
+	border-radius: 5px;
+	display: block;
+	height: auto;
+	width: 100%;
+}
+
+.article .hero {
+	max-width: 600px;
+}
+
+.steps {
+	display: grid;
+	gap: 1.5em;
+	grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+	max-width: 800px;
+	margin: 1.5em 0;
+}
+
+.split {
+	align-items: start;
+	display: grid;
+	gap: 1em 2em;
+	grid-template-columns: 3fr 2fr;
+}
+
+.split p:first-child {
+	margin-top: 0;
+}
+
+.article figure {
+	margin: 0;
+}
+
+.article figcaption {
+	font-size: 0.9375em;
+	margin-top: 0.5em;
+}
+
 /*PHONES*/
 @media screen and (max-width: 700px) {
 	.nav {
@@ -186,6 +239,9 @@ h1 {
 	.content {
 		flex-direction: column;
 		padding: 1.5em;
+	}
+	.split {
+		grid-template-columns: 1fr;
 	}
 	#portrait {
 		align-self: center;
