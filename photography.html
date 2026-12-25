@@ -3,14 +3,13 @@
 <head>
   <meta charset="utf-8">
   <title>Photography | Nick Long</title>
-  <meta name="description" content="Nick Long's personal site">
+  <meta name="description" content="Photographs by Nick Long.">
   <meta name="author" content="Nicholas Long">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="req/styles.css?v=2">
+  <link rel="stylesheet" href="req/styles.css?v=3">
   <link rel="icon" type="image/png" href="req/logo.png">
 </head>
 <body>
@@ -18,18 +17,29 @@
     <a class="name" href="index.html"><img class="name_img" src="req/name.png" width="1800" height="600" alt="Nicholas Long, home"></a>
     <nav class="links" aria-label="Main">
       <a href="index.html">Home</a>
+      <a href="photography.html" aria-current="page">Photography</a>
       <a href="rocking-chair.html">Rocking chair</a>
       <a href="contact.html">Contact</a>
     </nav>
   </header>
-  <main class="content">
-    <div class="placeholder">
-      <h1>Photography</h1>
-      <p>Coming soon!</p>
+  <main class="content article">
+    <h1>Photography</h1>
+    <p class="lead">I've been teaching myself photography since I was 12. These are some of my favourites.</p>
+    <div class="gallery">
     </div>
+    <dialog class="viewer" aria-label="Photo viewer">
+      <img alt="">
+      <p class="viewer_caption"></p>
+      <div class="viewer_controls">
+        <button type="button" data-step="-1">Previous</button>
+        <button type="button" data-close>Close</button>
+        <button type="button" data-step="1">Next</button>
+      </div>
+    </dialog>
   </main>
   <footer class="footer">
     <p>&copy; Nicholas Long</p>
   </footer>
+  <script src="req/gallery.js"></script>
 </body>
 </html>
