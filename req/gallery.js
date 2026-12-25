@@ -45,6 +45,7 @@
 		const link = links[current];
 		photo.src = link.href;
 		photo.alt = link.querySelector('img').alt;
+		photo.title = photo.alt;
 		count.textContent = (current + 1) + ' of ' + links.length;
 	}
 
